@@ -1,35 +1,30 @@
-Employee Data Analysis
-Project Overview
+How to Run the Project
 
-This project analyses the IBM HR Analytics Employee Attrition dataset using Python and Pandas.
+Requirements:
 
-Objectives
-Load and explore employee data.
-Understand the dataset structure.
-Identify missing values and duplicate records.
-Explore employee attrition.
-Tools Used
 Python
-Jupyter Notebook
 Pandas
 NumPy
-Git and GitHub
+Matplotlib
+Seaborn
+Jupyter Notebook
+Installation
+bash
+"python -m pip install -r requirements.txt"
+
+Running the Project:
+
+Clone the repository.
+Open the project in VS Code.
+Install the required libraries.
+Open the notebooks folder.
+Run data_cleaning.ipynb.
+Run exploratory_analysis.ipynb.
+Run visualisations.ipynb.
+Reports
+reports/summary.md – Summary of findings.
+reports/visualisations.html – HTML report.
+reports/figures/ – Five saved charts.
 Dataset
 
-IBM HR Analytics Employee Attrition Dataset.
-
-The dataset contains 1,470 employee records and 35 columns.
-
-Business Questions
-Which department has the highest employee attrition?
-Does overtime affect employee attrition?
-Which job roles have the highest attrition?
-Does job satisfaction influence employee attrition?
-Is employee age related to employee attrition?
-Notebook
-
-notebooks/employee_analysis.ipynb
-
-Dataset Location
-
-Place the downloaded CSV file inside the data/ folder.
+The cleaned employee dataset is available at data/clean_data.csv.
